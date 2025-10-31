@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sophi Systems Play - Jogo TI</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h1 class="logo">Sophi Systems <span>Play</span></h1>
+</nav>
+
+<div class="container">
+    <h2>Jogo de Tecnologias da Informação</h2>
+
+    <label for="difficulty">Escolha o nível:</label>
+    <select id="difficulty">
+        <option value="facil">Fácil</option>
+        <option value="medio">Médio</option>
+        <option value="dificil">Difícil</option>
+    </select>
+
+    <button id="btnStart">Iniciar Jogo</button>
+    <button id="btnRestart" class="restart">Reiniciar</button>
+
+    <h3>Pontuação: <span id="score">100</span></h3>
+
+    <div id="items" class="items"></div>
+
+    <div class="zones">
+        <div class="zone" data-category="linguagem">Linguagens de Programação</div>
+        <div class="zone" data-category="framework">Frameworks / Bibliotecas</div>
+        <div class="zone" data-category="relacional">Banco de Dados Relacional</div>
+        <div class="zone" data-category="naorelacional">Banco de Dados Não Relacional</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+/* Fundo e fonte */
+body {
+    background: #e6e0f8; /* fundo roxo clarinho */
+    color: #000000;      /* roxo escuro para texto */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background: #6600cc; /* roxo forte */
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(255, 239, 239, 0.126);
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+.logo span {
+    color: #cc99ff; /* roxo claro */
+}
+
+/* Container */
+.container {
+    margin-top: 20px;
+}
+
+/* Botões */
+button {
+    background: #9933ff;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background: #b266ff;
+}
+
+.restart {
+    margin-left: 10px;
+}
+
+/* Lista de itens */
+.items {
+    margin: 25px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.item {
+    padding: 10px 15px;
+    background: #cc99ff;  /* roxo médio */
+    border: 2px dashed #6600cc; /* roxo escuro */
+    cursor: grab;
+    font-size: 18px;
+    border-radius: 8px;
+    color: #330066;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.item:hover {
+    background: #d9b3ff;
+}
+
+/* Zonas */
+.zones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+.zone {
+    border: 3px dashed #9933ff;
+    padding: 20px;
+    min-height: 150px;
+    border-radius: 12px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    background-color: #f2e6ff; /* roxo clarinho */
+    transition: all 0.3s ease;
+}
+
+/* Itens dentro das zonas */
+.zone-item {
+    padding: 5px 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    width: 90%;
+    text-align: center;
+    background-color: #6600cc; /* roxo forte */
+    transition: all 0.3s ease;
+}
+
+/* Animações de feedback */
+.acerto {
+    animation: acertoAnim 0.5s ease;
+}
+
+.erro {
+    animation: erroAnim 0.5s ease;
+}
+
+@keyframes acertoAnim {
+    0% { transform: scale(1); background-color: #6600cc; }
+    50% { transform: scale(1.1); background-color: #cc99ff; }
+    100% { transform: scale(1); background-color: #f2e6ff; }
+}
+
+@keyframes erroAnim {
+    0% { background-color: #f2e6ff; }
+    50% { background-color: #ff4d4d; } /* vermelho temporário */
+    100% { background-color: #f2e6ff; }
+}
+
+/* Ranking */
+#ranking {
+    margin-top: 15px;
+    text-align: left;
+    color: #330066;
+}
+#ranking li {
+    margin: 3px 0;
+}
